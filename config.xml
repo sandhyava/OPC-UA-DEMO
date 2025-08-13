@@ -1,0 +1,6 @@
+<!-- config.xml -->
+<OpcUaValues>
+  <Value id="Id">23</Value>
+  <Value id="Age">10</Value>
+  <Value id="Weight">32</Value>
+</OpcUaValues>
